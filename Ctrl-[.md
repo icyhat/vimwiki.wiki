@@ -1,0 +1,1 @@
+[same as ESC](https://github.com/icyhat/vimwiki/wiki/ESC)
